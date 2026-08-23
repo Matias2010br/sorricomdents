@@ -1,0 +1,1186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorricomdents</title>
+<meta name="description" content="Clínica odontológica na Liberdade, São Paulo. Dra. Tarciana Lima — CRO/SP 174436. Ortodontia, estética dental e clínica geral, com plano de tratamento por escrito.">
+<meta name="author" content="Sorricomdents Odontologia LTDA">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sorricomdents.vercel.app/">
+<meta name="theme-color" content="#A0782F">
+
+<!-- Open Graph. Se trocar de domínio, atualize og:url, og:image e twitter:image. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sorricomdents">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Sorricomdents — Clínica odontológica na Liberdade, São Paulo">
+<meta property="og:description" content="Ortodontia, estética dental e clínica geral com a Dra. Tarciana Lima (CRO/SP 174436). Avaliação com plano de tratamento por escrito. 4,8 no Google.">
+<meta property="og:url" content="https://sorricomdents.vercel.app/">
+<meta property="og:image" content="https://res.cloudinary.com/blsvebeb/image/upload/c_crop,x_0,y_160,w_1600,h_840/c_scale,w_1200,h_630/f_jpg,q_80/sorricomdents/recepcao.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Recepção da clínica Sorricomdents, na Liberdade, São Paulo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sorricomdents — Clínica odontológica na Liberdade, São Paulo">
+<meta name="twitter:description" content="Ortodontia, estética dental e clínica geral com a Dra. Tarciana Lima (CRO/SP 174436). Avaliação com plano de tratamento por escrito.">
+<meta name="twitter:image" content="https://res.cloudinary.com/blsvebeb/image/upload/c_crop,x_0,y_160,w_1600,h_840/c_scale,w_1200,h_630/f_jpg,q_80/sorricomdents/recepcao.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3ClinearGradient id='f' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23D9B769'/%3E%3Cstop offset='.5' stop-color='%23BE9640'/%3E%3Cstop offset='1' stop-color='%239C7529'/%3E%3C/linearGradient%3E%3Crect width='32' height='32' rx='7' fill='%23FBF8F3'/%3E%3Cpath fill='url(%23f)' d='M16 4.6c-2.7 0-3.7 1.1-5.7 1.1-2.6 0-4.8 2.1-4.8 5.4 0 4 1.5 7.3 2.7 10.7.9 2.5 1.7 5.2 3.2 5.2 1.6 0 1.7-2.9 1.9-4.9.2-1.7.4-3 1-3s.8 1.3 1 3c.2 2 .3 4.9 1.9 4.9 1.5 0 2.3-2.7 3.2-5.2 1.2-3.4 2.7-6.7 2.7-10.7 0-3.3-2.2-5.4-4.8-5.4-2 0-3-1.1-5.7-1.1z'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+/* ============================================================
+   SORRICOMDENTS — landing page de captação
+   Paleta: dourado + branco + marrom claro (extraída da marca)
+   Tipos: Cormorant Garamond (display) / Figtree (texto) / IBM Plex Mono (dados)
+   Tema claro fixo — sem dark mode automático.
+   ============================================================ */
+
+:root{
+  color-scheme: light;
+
+  --ink:          #2A211A;
+  --ink-soft:     #5A4A3B;
+  --muted:        #7C6853;
+  --hairline:     #E6DACA;
+  --ground:       #FBF8F3;
+  --ground-2:     #F3ECE1;
+  --surface:      #FFFFFF;
+
+  --gold:         #98712B;   /* dourado legível como texto */
+  --gold-lite:    #C9A44C;   /* dourado claro, brilho */
+  --gold-tint:    #F6EDD9;
+  --gold-grad:    linear-gradient(150deg,#D9B769 0%,#BE9640 46%,#9C7529 100%);
+
+  --brown:        #6B5136;
+  --brown-deep:   #33281D;
+  --brown-ink:    #F7F1E6;
+  --brown-soft:   #D3C2A9;
+
+  --on-gold:      #241B12;
+  --alert:        #A93B1F;
+  --focus:        #7A5A20;
+
+  --shadow-sm:    0 1px 2px rgba(60,45,25,.05), 0 4px 14px rgba(60,45,25,.05);
+  --shadow-lg:    0 2px 4px rgba(60,45,25,.06), 0 20px 50px rgba(60,45,25,.13);
+  --radius:       14px;
+  --radius-sm:    9px;
+  --maxw:         1120px;
+
+  --f-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --f-body:    "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --f-mono:    "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+
+html{ scroll-behavior:smooth; }
+
+body{
+  margin:0;
+  background:var(--ground);
+  color:var(--ink);
+  font-family:var(--f-body);
+  font-size:17px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+h1,h2,h3{ font-family:var(--f-display); font-weight:500; text-wrap:balance; margin:0; line-height:1.1; letter-spacing:-.005em; }
+h1{ font-size:clamp(2.5rem,5.6vw,4.3rem); }
+h2{ font-size:clamp(2rem,3.9vw,3rem); }
+h3{ font-size:1.35rem; line-height:1.22; }
+p{ margin:0; }
+a{ color:inherit; }
+img{ max-width:100%; }
+
+.wrap{ width:100%; max-width:var(--maxw); margin-inline:auto; padding-inline:22px; }
+
+/* alvo de âncora não fica sob a barra fixa */
+[id]{ scroll-margin-top:88px; }
+
+.skip{
+  position:absolute; left:-9999px; top:0; z-index:100;
+  background:var(--surface); color:var(--ink); padding:.8rem 1.2rem;
+  border:2px solid var(--gold); border-radius:0 0 var(--radius-sm) 0; font-weight:700;
+}
+.skip:focus{ left:0; }
+
+.eyebrow{
+  font-family:var(--f-mono); font-size:.7rem; letter-spacing:.18em;
+  text-transform:uppercase; color:var(--gold); margin:0; font-weight:500;
+}
+.eyebrow--ondark{ color:#E2C888; }
+
+/* ---------- botões ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:.55rem;
+  font-family:var(--f-body); font-weight:700; font-size:1rem; line-height:1.15;
+  padding:1.05rem 1.6rem; border-radius:var(--radius-sm); border:1.5px solid transparent;
+  text-decoration:none; cursor:pointer; text-align:center;
+  transition:filter .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+}
+.btn--primary{ background:var(--gold-grad); color:var(--on-gold); box-shadow:0 1px 0 rgba(255,255,255,.35) inset; }
+.btn--primary:hover{ filter:brightness(1.07); }
+.btn--ghost{ background:transparent; color:var(--ink); border-color:var(--hairline); }
+.btn--ghost:hover{ border-color:var(--gold); color:var(--gold); }
+.btn--ondark{ background:transparent; color:var(--brown-ink); border-color:rgba(247,241,230,.34); }
+.btn--ondark:hover{ background:rgba(247,241,230,.1); }
+.btn--block{ width:100%; }
+.btn svg{ flex:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{
+  outline:3px solid var(--focus); outline-offset:2px; border-radius:4px;
+}
+
+/* ---------- topo ---------- */
+.topbar{
+  position:sticky; top:0; z-index:40;
+  background:rgba(251,248,243,.92);
+  backdrop-filter:blur(11px);
+  border-bottom:1px solid var(--hairline);
+}
+.topbar__in{ display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:68px; }
+.brand{ display:flex; align-items:center; gap:.6rem; text-decoration:none; }
+.brand__mark{ width:26px; height:26px; flex:none; }
+.brand__name{
+  font-family:var(--f-display); font-size:1.5rem; font-weight:600; letter-spacing:.01em;
+  background:var(--gold-grad); -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.topbar__meta{ display:none; font-family:var(--f-mono); font-size:.74rem; color:var(--muted); letter-spacing:.03em; }
+.topbar__cta{ padding:.72rem 1.15rem; font-size:.9rem; white-space:nowrap; }
+@media (max-width:759px){ .topbar__cta{ display:none; } }
+@media (min-width:920px){ .topbar__meta{ display:block; } }
+
+/* ---------- hero ---------- */
+.hero{ padding:clamp(2.4rem,5vw,4rem) 0 clamp(2.2rem,4vw,3rem); position:relative; }
+.hero::before{
+  content:""; position:absolute; inset:0 0 auto 0; height:340px; pointer-events:none;
+  background:radial-gradient(1000px 300px at 18% 0%, var(--gold-tint), transparent 70%);
+}
+.hero__grid{ display:grid; gap:clamp(1.8rem,3.5vw,3rem); align-items:start; position:relative; }
+@media (min-width:960px){ .hero__grid{ grid-template-columns:1.05fr .95fr; } }
+.hero__col{ display:flex; flex-direction:column; gap:1.25rem; }
+.hero__h1 em{
+  font-style:italic; font-weight:500;
+  background:var(--gold-grad); -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.hero__lede{ font-size:clamp(1.03rem,1.5vw,1.13rem); color:var(--ink-soft); max-width:36em; }
+
+/* linha de identificação rápida: quem, onde, quem atende */
+.idline{
+  display:flex; flex-wrap:wrap; gap:.45rem .5rem; align-items:center;
+  font-size:.85rem; color:var(--ink-soft);
+}
+.chip{
+  display:inline-flex; align-items:center; gap:.4rem;
+  background:var(--surface); border:1px solid var(--hairline); border-radius:100px;
+  padding:.34rem .8rem; font-weight:600; font-size:.83rem; white-space:nowrap;
+}
+.chip svg{ color:var(--gold); flex:none; }
+
+.rating{
+  display:inline-flex; align-items:center; gap:.85rem; flex-wrap:wrap;
+  border:1px solid var(--hairline); background:var(--surface);
+  border-radius:var(--radius-sm); padding:.7rem 1rem; box-shadow:var(--shadow-sm);
+  align-self:flex-start; text-decoration:none;
+}
+.rating:hover{ border-color:var(--gold); }
+.rating__n{ font-family:var(--f-display); font-size:2rem; font-weight:600; line-height:1; color:var(--gold); font-variant-numeric:tabular-nums; }
+.rating__stars{ color:var(--gold-lite); letter-spacing:.1em; font-size:.95rem; line-height:1.2; }
+.rating__t{ font-size:.84rem; color:var(--muted); line-height:1.35; }
+
+.hero__actions{ display:flex; flex-wrap:wrap; gap:.7rem; }
+.hero__actions .btn{ flex:1 1 auto; min-width:210px; }
+
+.hero__figure{ margin:0; display:flex; flex-direction:column; gap:.5rem; }
+.hero__img{
+  display:block; width:100%; height:auto; aspect-ratio:760/418; object-fit:cover;
+  border-radius:var(--radius); border:1px solid var(--hairline); box-shadow:var(--shadow-sm);
+  background:var(--ground-2);
+}
+.figcap{ font-family:var(--f-mono); font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+
+/* ---------- formulário ---------- */
+.formcard{
+  background:var(--surface); border:1px solid var(--hairline);
+  border-radius:var(--radius); box-shadow:var(--shadow-lg);
+  padding:clamp(1.35rem,3vw,1.9rem);
+  display:flex; flex-direction:column; gap:1.05rem;
+  position:relative; overflow:hidden;
+}
+.formcard::before{ content:""; position:absolute; inset:0 0 auto 0; height:4px; background:var(--gold-grad); }
+.formcard__head{ display:flex; flex-direction:column; gap:.25rem; }
+.formcard__title{ font-family:var(--f-display); font-size:1.85rem; font-weight:600; line-height:1.1; }
+.formcard__sub{ font-size:.92rem; color:var(--muted); }
+.field{ display:flex; flex-direction:column; gap:.36rem; }
+.field__label{ font-family:var(--f-mono); font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+.field__input,.field__select{
+  font-family:var(--f-body); font-size:1rem; color:var(--ink);
+  background:var(--ground-2); border:1.5px solid transparent; border-radius:var(--radius-sm);
+  padding:.9rem .95rem; width:100%; min-height:48px;
+  transition:border-color .16s ease, background .16s ease;
+}
+.field__input::placeholder{ color:var(--muted); opacity:.9; }
+.field__input:hover,.field__select:hover{ border-color:var(--hairline); }
+.field__input:focus,.field__select:focus{ background:var(--surface); border-color:var(--gold); }
+.field__input[aria-invalid="true"],.field__select[aria-invalid="true"]{ border-color:var(--alert); background:#FDF2EE; }
+.field__err{ font-size:.83rem; color:var(--alert); font-weight:600; line-height:1.4; }
+.field__err:empty{ display:none; }
+.fieldrow{ display:grid; gap:1.05rem; }
+@media (min-width:520px){ .fieldrow{ grid-template-columns:1fr 1fr; } }
+.consent{ display:flex; gap:.65rem; align-items:flex-start; font-size:.84rem; color:var(--ink-soft); line-height:1.5; }
+.consent input{ margin-top:.24rem; width:19px; height:19px; accent-color:var(--gold); flex:none; cursor:pointer; }
+.consent label{ cursor:pointer; }
+.link-privacy{
+  background:none; border:0; padding:0; margin:0; font:inherit; color:var(--gold);
+  font-weight:700; text-decoration:underline; cursor:pointer; white-space:nowrap;
+}
+.link-privacy:hover{ color:var(--brown); }
+.formcard__fine{ font-family:var(--f-mono); font-size:.69rem; color:var(--muted); text-align:center; letter-spacing:.02em; line-height:1.5; }
+
+/* painel de confirmação */
+.ready{ display:none; flex-direction:column; gap:1rem; }
+.ready__top{ display:flex; flex-direction:column; gap:.4rem; text-align:center; }
+.ready__mark{
+  width:54px; height:54px; margin-inline:auto; border-radius:50%;
+  background:var(--gold-grad); color:var(--on-gold);
+  display:grid; place-items:center;
+}
+.ready__title{ font-family:var(--f-display); font-size:1.7rem; font-weight:600; line-height:1.12; }
+.ready__sub{ color:var(--ink-soft); font-size:.94rem; }
+.preview{
+  background:var(--ground-2); border:1px dashed var(--hairline); border-radius:var(--radius-sm);
+  padding:.9rem 1rem; font-family:var(--f-mono); font-size:.78rem; line-height:1.65;
+  color:var(--ink-soft); white-space:pre-wrap; word-break:break-word; margin:0;
+}
+.ready__edit{
+  background:none; border:0; padding:.4rem; font:inherit; font-size:.86rem; color:var(--muted);
+  text-decoration:underline; cursor:pointer; align-self:center;
+}
+.ready__edit:hover{ color:var(--gold); }
+.is-ready .formcard__body{ display:none; }
+.is-ready .ready{ display:flex; }
+
+/* ---------- faixa ---------- */
+.strip{ border-block:1px solid var(--hairline); background:var(--ground-2); }
+.strip__in{ display:grid; gap:1.6rem 2.4rem; padding:2rem 0; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); }
+.stat__n{ font-family:var(--f-display); font-size:2.2rem; font-weight:600; line-height:1.05; color:var(--gold); font-variant-numeric:tabular-nums; }
+.stat__l{ font-size:.88rem; color:var(--muted); margin-top:.45rem; }
+
+/* ---------- seções ---------- */
+.sec{ padding:clamp(3rem,6.5vw,5rem) 0; }
+.sec--alt{ background:var(--ground-2); border-block:1px solid var(--hairline); }
+.sec__head{ display:flex; flex-direction:column; gap:.85rem; max-width:46ch; margin-bottom:clamp(1.8rem,3.5vw,2.6rem); }
+.sec__lede{ color:var(--ink-soft); }
+
+/* tratamentos */
+.tracks{ display:grid; gap:1.15rem; }
+@media (min-width:880px){ .tracks{ grid-template-columns:1fr 1fr; } }
+.track{
+  border-radius:var(--radius); padding:clamp(1.5rem,3vw,2.1rem);
+  display:flex; flex-direction:column; gap:1.15rem;
+  border:1px solid var(--hairline); background:var(--surface); box-shadow:var(--shadow-sm);
+}
+.track--dark{ background:var(--brown-deep); border-color:transparent; color:var(--brown-ink); }
+.track--dark .track__desc{ color:var(--brown-soft); }
+.track--dark .list li{ border-color:rgba(247,241,230,.16); }
+.track--dark .list b{ color:#FFFFFF; }
+.track--dark .list span{ color:var(--brown-soft); }
+.track__h{ font-size:1.75rem; }
+.track--dark .track__h{ color:#FFFFFF; }
+.track__desc{ color:var(--ink-soft); font-size:.98rem; }
+.list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; }
+.list li{ border-top:1px solid var(--hairline); padding:.8rem 0; display:flex; flex-direction:column; gap:.12rem; }
+.list b{ font-weight:700; font-size:.96rem; }
+.list span{ font-size:.88rem; color:var(--muted); }
+.track .btn{ margin-top:auto; }
+
+/* outros procedimentos (placa da fachada) */
+.also{
+  margin-top:1.15rem; border:1px solid var(--hairline); background:var(--surface);
+  border-radius:var(--radius); padding:1.3rem clamp(1.3rem,3vw,1.9rem);
+  display:flex; flex-direction:column; gap:.7rem; box-shadow:var(--shadow-sm);
+}
+.tags{ display:flex; flex-wrap:wrap; gap:.45rem; list-style:none; margin:0; padding:0; }
+.tags li{
+  font-size:.85rem; font-weight:600; color:var(--brown);
+  background:var(--gold-tint); border-radius:100px; padding:.32rem .85rem;
+}
+
+/* escala de cor */
+.shade{ display:flex; gap:4px; }
+.shade__tab{
+  flex:1; height:54px; border-radius:5px 5px 9px 9px;
+  display:flex; align-items:flex-end; justify-content:center; padding-bottom:5px;
+  font-family:var(--f-mono); font-size:.6rem; color:#5A4A32; letter-spacing:.04em;
+  box-shadow:inset 0 -1px 0 rgba(0,0,0,.09);
+}
+.shade__cap{ font-family:var(--f-mono); font-size:.68rem; color:var(--muted); display:flex; justify-content:space-between; margin-top:.55rem; letter-spacing:.04em; gap:1rem; }
+
+/* passos */
+.steps{ display:grid; gap:1.1rem; }
+@media (min-width:600px){ .steps{ grid-template-columns:repeat(2,1fr); } }
+@media (min-width:900px){ .steps{ grid-template-columns:repeat(4,1fr); } }
+.step{ display:flex; flex-direction:column; gap:.5rem; padding-top:1rem; border-top:2px solid var(--gold); }
+.step__n{ font-family:var(--f-mono); font-size:.72rem; letter-spacing:.13em; color:var(--gold); font-weight:500; }
+.step__t{ font-family:var(--f-display); font-size:1.35rem; font-weight:600; line-height:1.15; }
+.step__d{ font-size:.92rem; color:var(--muted); }
+
+/* depoimentos */
+.quotes{ display:grid; gap:1.1rem; }
+@media (min-width:700px){ .quotes{ grid-template-columns:repeat(2,1fr); } }
+@media (min-width:960px){ .quotes{ grid-template-columns:repeat(3,1fr); } }
+.quote{
+  background:var(--surface); border:1px solid var(--hairline); border-radius:var(--radius);
+  padding:1.5rem; display:flex; flex-direction:column; gap:.9rem; box-shadow:var(--shadow-sm);
+  margin:0;
+}
+.quote__stars{ color:var(--gold-lite); letter-spacing:.14em; font-size:.9rem; line-height:1; }
+.quote__txt{ font-family:var(--f-display); font-size:1.22rem; line-height:1.35; color:var(--ink); margin:0; }
+.quote__who{ font-family:var(--f-mono); font-size:.71rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-top:auto; }
+
+/* faq */
+.faq{ display:flex; flex-direction:column; max-width:760px; }
+.faq details{ border-top:1px solid var(--hairline); }
+.faq details:last-of-type{ border-bottom:1px solid var(--hairline); }
+.faq summary{ cursor:pointer; list-style:none; padding:1.15rem 2.6rem 1.15rem 0; position:relative; font-weight:600; font-size:1.03rem; }
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::after{ content:"+"; position:absolute; right:.4rem; top:50%; transform:translateY(-50%); font-family:var(--f-mono); font-size:1.35rem; color:var(--gold); line-height:1; }
+.faq details[open] summary::after{ content:"–"; }
+.faq__a{ padding:0 2.6rem 1.25rem 0; color:var(--ink-soft); font-size:.98rem; }
+
+/* fotos da clínica */
+.gallery{ display:grid; gap:1.15rem; margin-bottom:1.15rem; }
+@media (min-width:700px){ .gallery{ grid-template-columns:1fr 1fr; } }
+.shot{ margin:0; display:flex; flex-direction:column; gap:.55rem; }
+.shot img{
+  display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover;
+  border-radius:var(--radius); border:1px solid var(--hairline); box-shadow:var(--shadow-sm);
+  background:var(--ground-2);
+}
+
+/* visita */
+.visit{ display:grid; gap:1.15rem; }
+@media (min-width:880px){ .visit{ grid-template-columns:1.05fr .95fr; } }
+.card{
+  background:var(--surface); border:1px solid var(--hairline); border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,1.9rem); box-shadow:var(--shadow-sm);
+  display:flex; flex-direction:column; gap:1rem;
+}
+.card .btn{ margin-top:auto; }
+.kv{ display:grid; grid-template-columns:auto 1fr; gap:.6rem 1.2rem; align-items:baseline; margin:0; }
+.kv dt{ font-family:var(--f-mono); font-size:.7rem; letter-spacing:.11em; text-transform:uppercase; color:var(--muted); }
+.kv dd{ margin:0; font-size:.97rem; font-variant-numeric:tabular-nums; overflow-wrap:anywhere; min-width:0; }
+.kv dd a{ color:var(--gold); font-weight:600; text-decoration:none; }
+.kv dd a:hover{ text-decoration:underline; }
+.kv .today{ color:var(--gold); font-weight:700; }
+@media (max-width:520px){ .kv{ grid-template-columns:1fr; gap:.15rem; } .kv dd{ margin-bottom:.6rem; } }
+
+/* cta final */
+.finale{ background:var(--brown-deep); color:var(--brown-ink); position:relative; overflow:hidden; }
+.finale::before{ content:""; position:absolute; inset:0 0 auto 0; height:3px; background:var(--gold-grad); }
+.finale__in{ padding:clamp(2.8rem,5.5vw,4.4rem) 0; display:grid; gap:2rem; align-items:center; }
+@media (min-width:900px){ .finale__in{ grid-template-columns:1fr auto; } }
+.finale h2{ color:#FFFFFF; max-width:17ch; }
+.finale h2 em{ font-style:italic; background:var(--gold-grad); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.finale p{ color:var(--brown-soft); max-width:44ch; margin-top:.9rem; }
+.finale__actions{ display:flex; flex-direction:column; gap:.7rem; min-width:min(100%,300px); }
+
+/* rodapé */
+.foot{ background:var(--ground-2); border-top:1px solid var(--hairline); }
+.foot__in{ padding:2.4rem 0 6.8rem; display:flex; flex-direction:column; gap:1rem; }
+.foot__legal{ font-size:.82rem; color:var(--muted); max-width:74ch; line-height:1.55; }
+.foot__cro{ font-family:var(--f-mono); font-size:.77rem; color:var(--ink-soft); letter-spacing:.03em; }
+.foot__links{ display:flex; gap:1.2rem; flex-wrap:wrap; font-size:.9rem; }
+.foot__links a,.foot__links button{
+  color:var(--gold); font-weight:600; text-decoration:none;
+  background:none; border:0; padding:0; font-family:inherit; font-size:inherit; cursor:pointer;
+}
+.foot__links a:hover,.foot__links button:hover{ text-decoration:underline; }
+@media (min-width:760px){ .foot__in{ padding-bottom:2.6rem; } }
+
+/* barra fixa mobile */
+.dock{
+  position:fixed; left:0; right:0; bottom:0; z-index:50;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(11px); border-top:1px solid var(--hairline);
+  padding:.6rem 14px calc(.6rem + env(safe-area-inset-bottom));
+  display:flex; gap:.5rem;
+}
+.dock .btn{ padding:.9rem .85rem; font-size:.93rem; white-space:nowrap; }
+.dock .btn--ghost{ flex:0 0 auto; }
+.dock .btn--primary{ flex:1 1 auto; }
+@media (min-width:760px){ .dock{ display:none; } }
+
+/* modal de privacidade */
+.modal{
+  border:0; padding:0; max-width:640px; width:calc(100% - 2rem); position:relative;
+  border-radius:var(--radius); background:var(--surface); color:var(--ink);
+  box-shadow:var(--shadow-lg);
+}
+.modal::backdrop{ background:rgba(42,33,26,.55); }
+.modal__in{ padding:clamp(1.4rem,4vw,2rem); display:flex; flex-direction:column; gap:1rem; max-height:82vh; overflow-y:auto; }
+.modal__x{
+  position:absolute; top:.55rem; right:.55rem; z-index:2;
+  width:38px; height:38px; display:grid; place-items:center;
+  background:var(--ground-2); border:1px solid var(--hairline); border-radius:50%;
+  color:var(--ink); cursor:pointer; font:inherit; line-height:1;
+}
+.modal__x:hover{ border-color:var(--gold); color:var(--gold); }
+body.modal-open .dock{ display:none; }
+.modal h2{ font-size:1.9rem; }
+.modal h3{ font-size:1.05rem; font-family:var(--f-body); font-weight:700; margin-top:.4rem; }
+.modal p, .modal li{ font-size:.92rem; color:var(--ink-soft); line-height:1.6; }
+.modal ul{ margin:.2rem 0 0; padding-left:1.15rem; display:flex; flex-direction:column; gap:.25rem; }
+.modal__close{ align-self:flex-end; }
+
+/* reveal */
+.rv{ opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease; }
+.rv.in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){
+  html{ scroll-behavior:auto; }
+  .rv{ opacity:1; transform:none; transition:none; }
+  *{ animation-duration:.001ms !important; transition-duration:.001ms !important; }
+}
+</style>
+
+</head>
+<body>
+<a class="skip" href="#agendar">Ir direto para o agendamento</a>
+
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="#topo" aria-label="Sorricomdents — início">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="gMarkTop" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#D9B769"/><stop offset="50%" stop-color="#BE9640"/><stop offset="1" stop-color="#9C7529"/>
+        </linearGradient></defs>
+        <path fill="url(#gMarkTop)" d="M16 3.2c-3.1 0-4.2 1.3-6.5 1.3-3 0-5.5 2.4-5.5 6.2 0 4.6 1.7 8.3 3.1 12.2 1 2.9 1.9 5.9 3.6 5.9 1.8 0 2-3.3 2.2-5.6.2-1.9.5-3.4 1.1-3.4s.9 1.5 1.1 3.4c.2 2.3.4 5.6 2.2 5.6 1.7 0 2.6-3 3.6-5.9 1.4-3.9 3.1-7.6 3.1-12.2 0-3.8-2.5-6.2-5.5-6.2-2.3 0-3.4-1.3-6.5-1.3z"/>
+      </svg>
+      <span class="brand__name">Sorricomdents</span>
+    </a>
+    <span class="topbar__meta">Liberdade · São Paulo · CRO/SP 174436</span>
+    <a class="btn btn--primary topbar__cta" href="#agendar">Agendar avaliação</a>
+  </div>
+</header>
+
+<main id="topo">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="h-hero">
+    <div class="wrap hero__grid">
+      <div class="hero__col">
+        <p class="eyebrow">Clínica odontológica · Liberdade, São Paulo</p>
+        <h1 class="hero__h1" id="h-hero">Antes de mexer no seu sorriso, você recebe o <em>plano inteiro por escrito</em>.</h1>
+
+        <div class="idline">
+          <span class="chip">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Rua Barão de Iguape, 474
+          </span>
+          <span class="chip">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+            Dra. Tarciana Lima · CRO/SP 174436
+          </span>
+          <span class="chip">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Seg–sex 9h–19h · Sáb 9h–16h
+          </span>
+        </div>
+
+        <p class="hero__lede">
+          Ortodontia, estética dental e clínica geral com a Dra. Tarciana Lima. Na avaliação você
+          entende o que o seu caso pede, quais opções existem e quanto tempo cada uma leva — e sai
+          com tudo por escrito, sem pressa para decidir na cadeira.
+        </p>
+
+        <a class="rating" href="https://maps.app.goo.gl/2nQpvB444gyWDfRf9" target="_blank" rel="noopener noreferrer">
+          <span class="rating__n">4,8</span>
+          <span>
+            <span class="rating__stars" aria-hidden="true">★★★★★</span>
+            <span class="rating__t">22 avaliações no Google</span>
+          </span>
+        </a>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#agendar">Agendar minha avaliação</a>
+          <a class="btn btn--ghost" id="wa-hero" href="https://wa.me/5511961531036" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+        </div>
+
+        <figure class="hero__figure">
+          <img class="hero__img" src="https://res.cloudinary.com/blsvebeb/image/upload/c_crop,x_0,y_360,w_1600,h_880/c_scale,w_1520/f_auto,q_auto/sorricomdents/recepcao.jpg" width="760" height="418" decoding="async"
+               alt="Recepção da Sorricomdents: luminária dourada em anel, parede de mármore claro e balcão de atendimento.">
+          <figcaption class="figcap">Recepção da clínica · Rua Barão de Iguape, 474 — Liberdade</figcaption>
+        </figure>
+      </div>
+
+      <!-- ============ FORMULÁRIO ============ -->
+      <div class="formcard" id="agendar">
+        <div class="formcard__head">
+          <span class="eyebrow">Leva 40 segundos</span>
+          <h2 class="formcard__title">Agende sua avaliação</h2>
+          <p class="formcard__sub">Você monta o pedido aqui e envia pelo WhatsApp (11) 96153-1036 com um clique.</p>
+        </div>
+
+        <div class="formcard__body">
+          <form id="lead" novalidate>
+            <div style="display:flex;flex-direction:column;gap:1.05rem">
+
+              <div class="field">
+                <label class="field__label" for="f-nome">Nome completo</label>
+                <input class="field__input" id="f-nome" name="nome" type="text" autocomplete="name"
+                       placeholder="Como podemos te chamar" aria-describedby="e-nome">
+                <p class="field__err" id="e-nome" data-err="nome" role="alert"></p>
+              </div>
+
+              <div class="fieldrow">
+                <div class="field">
+                  <label class="field__label" for="f-tel">WhatsApp</label>
+                  <input class="field__input" id="f-tel" name="telefone" type="tel" inputmode="numeric"
+                         autocomplete="tel" placeholder="(11) 91234-5678" maxlength="16" aria-describedby="e-telefone">
+                  <p class="field__err" id="e-telefone" data-err="telefone" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="f-quando">Melhor horário</label>
+                  <select class="field__select" id="f-quando" name="periodo" aria-describedby="e-periodo">
+                    <option value="">Selecione seu melhor horário</option>
+                    <option>Manhã (9h–12h)</option>
+                    <option>Tarde (12h–17h)</option>
+                    <option>Fim de tarde (17h–19h)</option>
+                    <option>Sábado (9h–16h)</option>
+                  </select>
+                  <p class="field__err" id="e-periodo" data-err="periodo" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="f-trat">O que te trouxe aqui</label>
+                <select class="field__select" id="f-trat" name="tratamento" aria-describedby="e-tratamento">
+                  <option value="">Selecione uma opção</option>
+                  <option>Aparelho ortodôntico (fixo ou autoligado)</option>
+                  <option>Alinhadores transparentes</option>
+                  <option>Clareamento dental</option>
+                  <option>Lentes de contato dental / facetas</option>
+                  <option>Limpeza, restauração ou canal</option>
+                  <option>Implante ou prótese</option>
+                  <option>Meu sorriso me incomoda, mas não sei o que preciso</option>
+                  <option>Outro tratamento</option>
+                </select>
+                <p class="field__err" id="e-tratamento" data-err="tratamento" role="alert"></p>
+              </div>
+
+              <div class="consent">
+                <input type="checkbox" id="f-lgpd" name="lgpd" aria-describedby="e-lgpd">
+                <span><label for="f-lgpd">Autorizo a Sorricomdents a entrar em contato comigo por WhatsApp ou telefone sobre este agendamento.</label> <button type="button" class="link-privacy" data-open-privacy>Ler a Política de Privacidade</button></span>
+              </div>
+              <p class="field__err" id="e-lgpd" data-err="lgpd" role="alert"></p>
+
+              <button class="btn btn--primary btn--block" type="submit">Preparar meu pedido</button>
+              <p class="formcard__fine">Nada é enviado automaticamente · Você confere a mensagem antes de mandar</p>
+            </div>
+          </form>
+        </div>
+
+        <div class="ready" id="ready" role="status" aria-live="polite">
+          <div class="ready__top">
+            <div class="ready__mark" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
+            </div>
+            <h3 class="ready__title" id="ready-title">Seu pedido está pronto para envio</h3>
+            <p class="ready__sub" id="ready-sub">Clique abaixo para enviar seus dados pelo WhatsApp e confirmar o melhor horário com a recepção.</p>
+          </div>
+          <p class="preview" id="preview"></p>
+          <a class="btn btn--primary btn--block" id="wa-go" href="https://wa.me/5511961531036" target="_blank" rel="noopener noreferrer">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.23 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.84-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.02s.87 2.34.99 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg>
+            Enviar pelo WhatsApp
+          </a>
+          <button type="button" class="ready__edit" id="edit-lead">Voltar e corrigir meus dados</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAIXA ============ -->
+  <section class="strip" aria-label="Resumo da clínica">
+    <div class="wrap strip__in">
+      <div class="rv">
+        <div class="stat__n">4,8★</div>
+        <div class="stat__l">média em 22 avaliações no Google</div>
+      </div>
+      <div class="rv">
+        <div class="stat__n">CRO/SP<br>174436</div>
+        <div class="stat__l">Dra. Tarciana Lima, responsável técnica</div>
+      </div>
+      <div class="rv">
+        <div class="stat__n">Sáb</div>
+        <div class="stat__l">atendimento aos sábados, das 9h às 16h</div>
+      </div>
+      <div class="rv">
+        <div class="stat__n">Liberdade</div>
+        <div class="stat__l">Rua Barão de Iguape, 474 — São Paulo/SP</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRATAMENTOS ============ -->
+  <section class="sec" id="tratamentos" aria-labelledby="h-trat">
+    <div class="wrap">
+      <div class="sec__head rv">
+        <p class="eyebrow">Duas frentes</p>
+        <h2 id="h-trat">Alinhar a mordida e trabalhar a aparência são coisas diferentes — e muita gente precisa das duas.</h2>
+        <p class="sec__lede">
+          Ortodontia move dente e corrige função. Estética trabalha forma e cor. A avaliação existe
+          justamente para dizer, no seu caso, o que vem primeiro e o que talvez nem seja necessário.
+        </p>
+      </div>
+
+      <div class="tracks">
+        <article class="track track--dark rv">
+          <p class="eyebrow eyebrow--ondark">Frente 1 · Ortodontia</p>
+          <h3 class="track__h">Colocar os dentes no lugar certo</h3>
+          <p class="track__desc">
+            A escolha do aparelho depende de três coisas: o tipo de má oclusão, o tempo que você tem
+            e a sua rotina. Explicamos as três antes de você decidir.
+          </p>
+          <ul class="list">
+            <li><b>Aparelho fixo metálico</b><span>Uma opção usada em muitos tipos de caso. A indicação depende da avaliação clínica.</span></li>
+            <li><b>Autoligado</b><span>Em geral permite consultas de ajuste mais espaçadas, conforme o planejamento de cada caso.</span></li>
+            <li><b>Alinhadores transparentes</b><span>Removível para comer e escovar. O andamento depende do tempo de uso diário e da indicação clínica.</span></li>
+            <li><b>Contenção</b><span>Etapa final do tratamento, importante para a manutenção do resultado ao longo do tempo.</span></li>
+          </ul>
+          <a class="btn btn--ondark" href="#agendar">Avaliar meu caso ortodôntico</a>
+        </article>
+
+        <article class="track rv">
+          <p class="eyebrow">Frente 2 · Estética</p>
+          <h3 class="track__h">Forma, cor e proporção</h3>
+          <p class="track__desc">
+            Nem todo caso pede lente. Às vezes um clareamento e um ajuste de contorno resolvem —
+            e é bom saber disso antes de desgastar qualquer dente.
+          </p>
+          <ul class="list">
+            <li><b>Clareamento</b><span>De consultório, caseiro supervisionado ou combinado, conforme a indicação.</span></li>
+            <li><b>Facetas em resina</b><span>Podem ser feitas na própria consulta. A possibilidade de reversão depende da técnica e das características de cada caso.</span></li>
+            <li><b>Lentes de porcelana</b><span>Tendem a manter a cor por mais tempo e exigem planejamento e ensaio prévio.</span></li>
+            <li><b>Restaurações estéticas</b><span>Troca de restaurações antigas escurecidas por resina na cor do dente.</span></li>
+          </ul>
+
+          <div>
+            <div class="shade" aria-hidden="true">
+              <div class="shade__tab" style="background:#C9AE84">B3</div>
+              <div class="shade__tab" style="background:#DAC29E">A3</div>
+              <div class="shade__tab" style="background:#E7D6BB">A2</div>
+              <div class="shade__tab" style="background:#F0E6D5">A1</div>
+              <div class="shade__tab" style="background:#F7F2E9">BL3</div>
+              <div class="shade__tab" style="background:#FCFAF4">BL1</div>
+            </div>
+            <p class="shade__cap"><span>escala de cor</span><span>o alvo é o natural, não o mais branco</span></p>
+          </div>
+
+          <a class="btn btn--ghost" href="#agendar">Avaliar meu caso estético</a>
+        </article>
+      </div>
+
+      <div class="also rv">
+        <p class="eyebrow">Também atendemos</p>
+        <ul class="tags">
+          <li>Limpeza</li><li>Restauração</li><li>Obturação</li><li>Canal</li>
+          <li>Extração</li><li>Implante</li><li>Prótese</li><li>Clareamento</li>
+        </ul>
+        <p style="font-size:.87rem;color:var(--muted)">Procedimentos informados na placa da clínica. A indicação de cada um depende da avaliação.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="sec sec--alt" aria-labelledby="h-como">
+    <div class="wrap">
+      <div class="sec__head rv">
+        <p class="eyebrow">Como funciona</p>
+        <h2 id="h-como">Da mensagem ao plano em quatro passos</h2>
+      </div>
+      <div class="steps">
+        <div class="step rv">
+          <span class="step__n">PASSO 01</span>
+          <h3 class="step__t">Você monta o pedido</h3>
+          <p class="step__d">Nome, WhatsApp e o que te incomoda. O site transforma isso numa mensagem pronta.</p>
+        </div>
+        <div class="step rv">
+          <span class="step__n">PASSO 02</span>
+          <h3 class="step__t">Envia pelo WhatsApp</h3>
+          <p class="step__d">Você confere a mensagem e manda. A recepção responde e fecha dia e hora com você.</p>
+        </div>
+        <div class="step rv">
+          <span class="step__n">PASSO 03</span>
+          <h3 class="step__t">Avaliação clínica</h3>
+          <p class="step__d">Exame, fotos e a documentação que o seu caso pedir, com a Dra. Tarciana.</p>
+        </div>
+        <div class="step rv">
+          <span class="step__n">PASSO 04</span>
+          <h3 class="step__t">Plano por escrito</h3>
+          <p class="step__d">Etapas, prazo estimado e condições. Você leva para casa e decide com calma.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="sec" id="avaliacoes" aria-labelledby="h-aval">
+    <div class="wrap">
+      <div class="sec__head rv">
+        <p class="eyebrow">Quem já passou por aqui</p>
+        <h2 id="h-aval">4,8 de média em 22 avaliações no Google</h2>
+        <p class="sec__lede">Avaliações reais, publicadas por pacientes no perfil da clínica no Google.</p>
+      </div>
+      <div class="quotes">
+        <figure class="quote rv">
+          <div class="quote__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+          <blockquote class="quote__txt">“Fui muito bem atendida na Sorricomdents! Equipe atenciosa, ambiente acolhedor e profissionais que passam muita confiança. Super recomendo!”</blockquote>
+          <figcaption class="quote__who">Jaque Santos · Google</figcaption>
+        </figure>
+        <figure class="quote rv">
+          <div class="quote__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+          <blockquote class="quote__txt">“Dra. Tarciana, muito atenciosa e cuidadosa com os procedimentos. Gostei bastante, super indico. Voltarei mais vezes.”</blockquote>
+          <figcaption class="quote__who">Eduardo Lima · Google</figcaption>
+        </figure>
+        <figure class="quote rv">
+          <div class="quote__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+          <blockquote class="quote__txt">“O atendimento muito bom, a doutora muito simpática. Eu indico e recomendo.”</blockquote>
+          <figcaption class="quote__who">Paulo Danilo · Google</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:1.4rem">
+        <a class="btn btn--ghost" href="https://maps.app.goo.gl/2nQpvB444gyWDfRf9" target="_blank" rel="noopener noreferrer">Ler as 22 avaliações no Google</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="sec sec--alt" id="duvidas" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="sec__head rv">
+        <p class="eyebrow">Antes de agendar</p>
+        <h2 id="h-faq">As dúvidas que aparecem em toda primeira consulta</h2>
+      </div>
+      <div class="faq rv">
+        <details>
+          <summary>Quanto tempo dura um tratamento ortodôntico?</summary>
+          <div class="faq__a">O tempo de tratamento varia conforme a avaliação clínica e a resposta de cada pessoa. Você recebe uma estimativa por escrito depois da documentação, e não um número solto no telefone.</div>
+        </details>
+        <details>
+          <summary>Vou precisar faltar no trabalho?</summary>
+          <div class="faq__a">A clínica atende de segunda a sexta das 9h às 19h e aos sábados das 9h às 16h. Marque no formulário o período que funciona para você.</div>
+        </details>
+        <details>
+          <summary>Onde fica e como chego?</summary>
+          <div class="faq__a">Rua Barão de Iguape, 474 — Liberdade, São Paulo/SP, CEP 01507-001. Se quiser, a recepção passa a melhor rota pelo WhatsApp antes da consulta.</div>
+        </details>
+        <details>
+          <summary>Atendem convênio?</summary>
+          <div class="faq__a">Pergunte à recepção pelo WhatsApp (11) 96153-1036 antes de agendar — assim você já chega sabendo como fica no seu caso.</div>
+        </details>
+        <details>
+          <summary>Como funcionam as condições de pagamento?</summary>
+          <div class="faq__a">As condições são apresentadas na consulta, junto com o plano, porque dependem do que o seu caso exige. Nada é fechado sem que você veja tudo por escrito antes.</div>
+        </details>
+        <details>
+          <summary>Aparelho dói?</summary>
+          <div class="faq__a">Costuma haver desconforto nos primeiros dias após a instalação e após alguns ajustes, e em geral ele é passageiro. Orientamos como reduzir. Dor forte ou persistente não é esperada — nesses casos, procure a clínica para reavaliação.</div>
+        </details>
+        <details>
+          <summary>Já usei aparelho e os dentes entortaram de novo. Tem jeito?</summary>
+          <div class="faq__a">É uma situação comum, muitas vezes ligada à interrupção do uso da contenção. O tempo de tratamento varia conforme a avaliação clínica — só o exame permite estimar.</div>
+        </details>
+        <details>
+          <summary>Lente de contato dental desgasta o dente?</summary>
+          <div class="faq__a">Depende da técnica e das características de cada caso: algumas indicações exigem desgaste, outras não. Essa é exatamente a conversa que precisa acontecer antes, e não depois — por isso a avaliação vem primeiro.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ A CLÍNICA ============ -->
+  <section class="sec" id="onde" aria-labelledby="h-onde">
+    <div class="wrap">
+      <div class="sec__head rv">
+        <p class="eyebrow">A clínica</p>
+        <h2 id="h-onde">Onde nos encontrar</h2>
+        <p class="sec__lede">Fotos reais da clínica, publicadas no perfil da Sorricomdents no Google.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="shot rv">
+          <img src="https://res.cloudinary.com/blsvebeb/image/upload/c_crop,x_0,y_90,w_1600,h_1140/c_scale,w_1400/f_auto,q_auto/sorricomdents/fachada.jpg" width="700" height="499" loading="lazy" decoding="async"
+               alt="Fachada da Sorricomdents na Rua Barão de Iguape, 474, com a placa da clínica e o nome da Dra. Tarciana Lima, CRO/SP 174436.">
+          <figcaption class="figcap">Fachada — Rua Barão de Iguape, 474</figcaption>
+        </figure>
+        <figure class="shot rv">
+          <img src="https://res.cloudinary.com/blsvebeb/image/upload/c_crop,x_0,y_500,w_1600,h_1200/c_scale,w_1400/f_auto,q_auto/sorricomdents/consultorio.jpg" width="700" height="525" loading="lazy" decoding="async"
+               alt="Consultório da Sorricomdents com cadeira odontológica, refletor e bancada de instrumentos.">
+          <figcaption class="figcap">Consultório</figcaption>
+        </figure>
+      </div>
+
+      <div class="visit">
+        <div class="card rv">
+          <dl class="kv">
+            <dt>Endereço</dt><dd>Rua Barão de Iguape, 474 — Liberdade<br>São Paulo/SP · CEP 01507-001</dd>
+            <dt>Telefone</dt><dd><a href="tel:+5511961531036">(11) 96153-1036</a></dd>
+            <dt>WhatsApp</dt><dd><a id="wa-kv" href="https://wa.me/5511961531036" target="_blank" rel="noopener noreferrer">(11) 96153-1036</a></dd>
+            <dt>Instagram</dt><dd><a href="https://www.instagram.com/_sorricomdents/" target="_blank" rel="noopener noreferrer">@_sorricomdents</a></dd>
+          </dl>
+          <a class="btn btn--ghost" href="https://maps.app.goo.gl/2nQpvB444gyWDfRf9" target="_blank" rel="noopener noreferrer">Abrir rota no Google Maps</a>
+        </div>
+        <div class="card rv">
+          <p class="eyebrow">Horários de atendimento</p>
+          <dl class="kv" id="hours">
+            <dt data-d="1">Segunda</dt><dd data-d="1">09h00 – 19h00</dd>
+            <dt data-d="2">Terça</dt><dd data-d="2">09h00 – 19h00</dd>
+            <dt data-d="3">Quarta</dt><dd data-d="3">09h00 – 19h00</dd>
+            <dt data-d="4">Quinta</dt><dd data-d="4">09h00 – 19h00</dd>
+            <dt data-d="5">Sexta</dt><dd data-d="5">09h00 – 19h00</dd>
+            <dt data-d="6">Sábado</dt><dd data-d="6">09h00 – 16h00</dd>
+            <dt data-d="0">Domingo</dt><dd data-d="0">Fechado</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="finale" aria-labelledby="h-cta">
+    <div class="wrap finale__in">
+      <div>
+        <p class="eyebrow eyebrow--ondark">Último passo</p>
+        <h2 id="h-cta" style="margin-top:.7rem">Seu sorriso não precisa de pressa. Precisa de <em>plano</em>.</h2>
+        <p>Monte seu pedido no formulário e envie pelo WhatsApp em um clique. Se preferir falar com alguém agora, o número está aqui do lado.</p>
+      </div>
+      <div class="finale__actions">
+        <a class="btn btn--primary" href="#agendar">Agendar minha avaliação</a>
+        <a class="btn btn--ondark" id="wa-direct" href="https://wa.me/5511961531036" target="_blank" rel="noopener noreferrer">WhatsApp (11) 96153-1036</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="brand">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="gMarkFoot" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#D9B769"/><stop offset="50%" stop-color="#BE9640"/><stop offset="1" stop-color="#9C7529"/>
+        </linearGradient></defs>
+        <path fill="url(#gMarkFoot)" d="M16 3.2c-3.1 0-4.2 1.3-6.5 1.3-3 0-5.5 2.4-5.5 6.2 0 4.6 1.7 8.3 3.1 12.2 1 2.9 1.9 5.9 3.6 5.9 1.8 0 2-3.3 2.2-5.6.2-1.9.5-3.4 1.1-3.4s.9 1.5 1.1 3.4c.2 2.3.4 5.6 2.2 5.6 1.7 0 2.6-3 3.6-5.9 1.4-3.9 3.1-7.6 3.1-12.2 0-3.8-2.5-6.2-5.5-6.2-2.3 0-3.4-1.3-6.5-1.3z"/>
+      </svg>
+      <span class="brand__name">Sorricomdents</span>
+    </div>
+    <nav class="foot__links" aria-label="Links do rodapé">
+      <a href="#agendar">Agendar</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#onde">Onde fica</a>
+      <button type="button" data-open-privacy>Política de Privacidade</button>
+      <a href="https://www.instagram.com/_sorricomdents/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://maps.app.goo.gl/2nQpvB444gyWDfRf9" target="_blank" rel="noopener noreferrer">Google Maps</a>
+    </nav>
+    <p class="foot__cro">
+      Responsável técnica: Dra. Tarciana Lima — CRO/SP 174436 · Sorricomdents Odontologia LTDA — CNPJ 65.119.719/0001-91
+    </p>
+    <p class="foot__legal">
+      Os resultados de tratamentos odontológicos variam de pessoa para pessoa e dependem de diagnóstico,
+      indicação clínica e adesão do paciente. Esta página tem caráter informativo e não substitui a consulta
+      com cirurgião-dentista. Conteúdo publicado em conformidade com o Código de Ética Odontológica e a
+      Resolução CFO 196/2019. As avaliações reproduzidas nesta página foram publicadas por pacientes no
+      perfil da clínica no Google, e as fotos são as publicadas nesse mesmo perfil.
+    </p>
+    <p class="foot__legal">© <span id="ano">2026</span> Sorricomdents · Rua Barão de Iguape, 474 — Liberdade, São Paulo/SP</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn--ghost" id="wa-dock" href="https://wa.me/5511961531036" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="btn btn--primary" href="#agendar">Agendar avaliação</a>
+</div>
+
+<!-- ============ POLÍTICA DE PRIVACIDADE ============ -->
+<dialog class="modal" id="privacy" aria-labelledby="privacy-title">
+  <button type="button" class="modal__x" id="privacy-x" aria-label="Fechar a política de privacidade">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="modal__in">
+    <p class="eyebrow">LGPD · Lei nº 13.709/2018</p>
+    <h2 id="privacy-title">Política de Privacidade</h2>
+
+    <h3>Quem trata seus dados</h3>
+    <p>Sorricomdents Odontologia LTDA — CNPJ 65.119.719/0001-91, Rua Barão de Iguape, 474 — Liberdade, São Paulo/SP, CEP 01507-001. Responsável técnica: Dra. Tarciana Lima, CRO/SP 174436.</p>
+
+    <h3>Quais dados são coletados</h3>
+    <p>Somente o que você digita no formulário desta página:</p>
+    <ul>
+      <li>nome;</li>
+      <li>telefone/WhatsApp;</li>
+      <li>o tratamento de interesse que você seleciona;</li>
+      <li>o melhor período para contato que você seleciona.</li>
+    </ul>
+    <p>Esta página não pede nem coleta CPF, endereço, e-mail, dados de pagamento ou informações de saúde.</p>
+
+    <h3>Como os dados chegam até a clínica</h3>
+    <p>Ao enviar o formulário, os dados que você digitou são transformados em uma mensagem de WhatsApp que <strong>você mesmo envia</strong> à clínica. A página não guarda os dados no seu navegador nem os transmite a nenhum servidor da Sorricomdents. Enquanto você não clicar em “Enviar pelo WhatsApp”, a clínica não recebe nada.</p>
+
+    <h3>Para que são usados</h3>
+    <p>Exclusivamente para entrar em contato com você, confirmar o melhor horário e realizar o agendamento da avaliação. Não usamos esses dados para publicidade nem os vendemos, cedemos ou compartilhamos com terceiros para fins comerciais.</p>
+
+    <h3>Base legal</h3>
+    <p>Consentimento do titular (art. 7º, I da LGPD), manifestado ao marcar a caixa de autorização, e a realização de procedimentos preliminares a seu pedido (art. 7º, V).</p>
+
+    <h3>Por quanto tempo ficam guardados</h3>
+    <p>A conversa fica registrada no WhatsApp da clínica pelo tempo necessário ao atendimento e ao histórico do agendamento. O envio da mensagem passa pela plataforma WhatsApp, que tem política de privacidade própria.</p>
+
+    <h3>Como pedir acesso, correção ou exclusão</h3>
+    <p>Você pode solicitar a qualquer momento a confirmação, o acesso, a correção ou a exclusão dos seus dados, além de revogar o consentimento. Basta pedir pelo WhatsApp <a href="https://wa.me/5511961531036" target="_blank" rel="noopener noreferrer">(11) 96153-1036</a>, pelo telefone <a href="tel:+5511961531036">(11) 96153-1036</a> ou pessoalmente na clínica, no endereço acima.</p>
+
+    <h3>Cookies</h3>
+    <p>Esta página não usa cookies de rastreamento nem ferramentas de publicidade. As fontes tipográficas são carregadas do Google Fonts, que pode registrar o endereço IP da requisição.</p>
+
+    <button type="button" class="btn btn--ghost modal__close" id="privacy-close">Fechar</button>
+  </div>
+</dialog>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Sorricomdents",
+  "legalName": "Sorricomdents Odontologia LTDA",
+  "taxID": "65.119.719/0001-91",
+  "description": "Clínica odontológica na Liberdade, São Paulo. Ortodontia, estética dental e clínica geral.",
+  "telephone": "+55 11 96153-1036",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Barão de Iguape, 474",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "postalCode": "01507-001",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -23.5582994, "longitude": -46.6322479 },
+  "hasMap": "https://maps.app.goo.gl/2nQpvB444gyWDfRf9",
+  "sameAs": [
+    "https://www.instagram.com/_sorricomdents/",
+    "https://maps.app.goo.gl/2nQpvB444gyWDfRf9"
+  ],
+  "employee": {
+    "@type": "Person",
+    "name": "Tarciana Lima",
+    "jobTitle": "Cirurgiã-dentista",
+    "identifier": "CRO/SP 174436"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "16:00" }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ==========================================================
+     CONFIGURAÇÃO
+     ----------------------------------------------------------
+     WHATSAPP : número da clínica (DDI + DDD + número, só dígitos).
+     ENDPOINT : deixe "" enquanto NÃO houver backend/CRM.
+                Com "" o formulário monta a mensagem e o próprio
+                paciente envia pelo WhatsApp — a página não afirma
+                em momento algum que a clínica já recebeu os dados.
+                Ao preencher com a URL de um CRM (Formspree, Zapier,
+                n8n, etc.), o lead passa a ser enviado por POST JSON
+                e o texto de confirmação muda automaticamente.
+     ========================================================== */
+  var WHATSAPP = "5511961531036";
+  var ENDPOINT = "";
+  /* ========================================================== */
+
+  var SAUDACAO = "Olá! Vim pelo site da Sorricomdents e gostaria de agendar uma avaliação.";
+  var waBase   = "https://wa.me/" + WHATSAPP;
+
+  var form    = document.getElementById("lead");
+  var card    = document.querySelector(".formcard");
+  var waGo    = document.getElementById("wa-go");
+  var preview = document.getElementById("preview");
+  var tel     = document.getElementById("f-tel");
+  var anoEl   = document.getElementById("ano");
+  var editBtn = document.getElementById("edit-lead");
+  var rTitle  = document.getElementById("ready-title");
+  var rSub    = document.getElementById("ready-sub");
+
+  if (anoEl) anoEl.textContent = new Date().getFullYear();
+
+  /* Links diretos de WhatsApp. Os href já vêm corretos no HTML;
+     aqui só acrescentamos o texto de saudação. */
+  ["wa-hero","wa-direct","wa-dock","wa-kv"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.href = waBase + "?text=" + encodeURIComponent(SAUDACAO);
+  });
+
+  /* Destaca o dia de hoje na tabela de horários. */
+  var hoje = new Date().getDay();
+  Array.prototype.forEach.call(
+    document.querySelectorAll('#hours [data-d="' + hoje + '"]'),
+    function(el){ el.classList.add("today"); }
+  );
+
+  /* Modal de privacidade. */
+  var dlg = document.getElementById("privacy");
+  function abrirPrivacidade(){
+    if (!dlg) return;
+    document.body.classList.add("modal-open");
+    if (typeof dlg.showModal === "function") dlg.showModal();
+    else dlg.setAttribute("open", "");
+  }
+  function fecharPrivacidade(){
+    if (!dlg) return;
+    if (typeof dlg.close === "function") dlg.close(); else dlg.removeAttribute("open");
+    document.body.classList.remove("modal-open");
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-open-privacy]"), function(b){
+    b.addEventListener("click", function(e){ e.preventDefault(); abrirPrivacidade(); });
+  });
+  ["privacy-close","privacy-x"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.addEventListener("click", fecharPrivacidade);
+  });
+  if (dlg){
+    /* clique no fundo escuro fecha */
+    dlg.addEventListener("click", function(e){ if (e.target === dlg) fecharPrivacidade(); });
+    /* tecla Esc dispara "close" nativo — mantém o body em sincronia */
+    dlg.addEventListener("close", function(){ document.body.classList.remove("modal-open"); });
+  }
+
+  /* Máscara de telefone brasileiro. */
+  if (tel) tel.addEventListener("input", function(){
+    var d = tel.value.replace(/\D/g,"").slice(0,11);
+    var out = "";
+    if (d.length) out = "(" + d.slice(0,2);
+    if (d.length >= 3) out += ") " + d.slice(2, d.length > 10 ? 7 : 6);
+    if (d.length >= 7) out += "-" + (d.length > 10 ? d.slice(7) : d.slice(6));
+    tel.value = out;
+  });
+
+  if (!form) return;
+
+  function erro(campo, msg){
+    var slot  = document.querySelector('[data-err="' + campo + '"]');
+    var input = form.elements[campo];
+    if (slot) slot.textContent = msg || "";
+    if (input && input.setAttribute){
+      if (msg) input.setAttribute("aria-invalid","true");
+      else input.removeAttribute("aria-invalid");
+    }
+  }
+
+  /* Limpa o erro assim que a pessoa corrige o campo. */
+  ["nome","telefone","tratamento","periodo","lgpd"].forEach(function(campo){
+    var input = form.elements[campo];
+    if (!input) return;
+    var ev = (input.type === "checkbox" || input.tagName === "SELECT") ? "change" : "input";
+    input.addEventListener(ev, function(){
+      if (input.getAttribute("aria-invalid") === "true") erro(campo, "");
+    });
+  });
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    var nome = form.elements.nome.value.trim().replace(/\s+/g," ");
+    var foneFmt = form.elements.telefone.value.trim();
+    var fone = foneFmt.replace(/\D/g,"");
+    var trat = form.elements.tratamento.value;
+    var per  = form.elements.periodo.value;
+    var ok   = true;
+
+    if (nome.length < 2){
+      erro("nome","Digite seu nome para a recepção saber com quem falar."); ok = false;
+    } else erro("nome","");
+
+    if (fone.length < 10 || fone.length > 11){
+      erro("telefone","Informe seu WhatsApp com DDD, no formato (11) 91234-5678."); ok = false;
+    } else erro("telefone","");
+
+    if (!per){
+      erro("periodo","Selecione o melhor período para a recepção entrar em contato."); ok = false;
+    } else erro("periodo","");
+
+    if (!trat){
+      erro("tratamento","Selecione uma opção. Se ainda não souber qual tratamento precisa, escolha “Meu sorriso me incomoda, mas não sei o que preciso”."); ok = false;
+    } else erro("tratamento","");
+
+    if (!form.elements.lgpd.checked){
+      erro("lgpd","Precisamos da sua autorização para entrar em contato com você."); ok = false;
+    } else erro("lgpd","");
+
+    if (!ok){
+      var primeiro = form.querySelector('[aria-invalid="true"]');
+      if (primeiro && primeiro.focus) primeiro.focus();
+      return;
+    }
+
+    var texto = SAUDACAO
+              + "\nNome: " + nome
+              + "\nWhatsApp: " + foneFmt
+              + "\nInteresse: " + trat
+              + "\nMelhor horário: " + per;
+
+    if (preview) preview.textContent = texto;
+    if (waGo) waGo.href = waBase + "?text=" + encodeURIComponent(texto);
+
+    /* Só afirma que a clínica recebeu quando existe backend de verdade. */
+    if (ENDPOINT){
+      try{
+        fetch(ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            nome: nome, telefone: fone, tratamento: trat, periodo: per, origem: "landing"
+          })
+        }).catch(function(){});
+      }catch(_){}
+      if (rTitle) rTitle.textContent = "Recebemos seu pedido";
+      if (rSub) rSub.textContent = "A recepção vai confirmar o horário. Se quiser adiantar, envie também pelo WhatsApp.";
+    }
+
+    card.classList.add("is-ready");
+    card.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (waGo && waGo.focus) waGo.focus({ preventScroll: true });
+  });
+
+  if (editBtn) editBtn.addEventListener("click", function(){
+    card.classList.remove("is-ready");
+    var n = document.getElementById("f-nome");
+    if (n && n.focus) n.focus();
+  });
+
+  /* Revelação suave ao rolar. */
+  var alvos = document.querySelectorAll(".rv");
+  if (!("IntersectionObserver" in window) ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    Array.prototype.forEach.call(alvos, function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: .08 });
+    Array.prototype.forEach.call(alvos, function(el){ io.observe(el); });
+  }
+})();
+</script>
+
+</body>
+</html>
